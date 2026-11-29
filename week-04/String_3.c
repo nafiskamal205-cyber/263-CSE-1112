@@ -20,8 +20,6 @@ int main()
 
         i++;
     }
-
     printf("Number of vowels = %d\n", count);
-
     return 0;
 }
