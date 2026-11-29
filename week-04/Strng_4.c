@@ -1,7 +1,5 @@
 // Program to count the number of words in a string
-
 #include <stdio.h>
-
 int main()
 {
     char str[100];
@@ -21,8 +19,6 @@ int main()
 
         i++;
     }
-
     printf("Number of words = %d\n", count);
-
     return 0;
 }
