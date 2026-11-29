@@ -1,0 +1,19 @@
+// Program to find the length of a string without using any library function
+#include <stdio.h>
+int main()
+{
+    char str[100];
+    int i = 0;
+
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin);
+
+    while (str[i] != '\0' && str[i] != '\n')
+    {
+        i++;
+    }
+
+    printf("Length of the string = %d\n", i);
+
+    return 0;
+}
