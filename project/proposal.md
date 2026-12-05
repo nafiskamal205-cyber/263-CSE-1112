@@ -42,7 +42,7 @@ This helps them find potential donors more easily.
 ### 7. Programming Concepts
 Which C programming concepts will you use?
 
-- [.] Variables and Data Types
+- [ ] Variables and Data Types
 - [ ] Input and Output
 - [ ] Operators
 - [ ] If-Else
