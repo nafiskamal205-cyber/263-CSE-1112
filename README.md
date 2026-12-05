@@ -5,12 +5,12 @@ Welcome to my programming practice repository!
 
 ## Student Information
 
-- **Name:**
-- **Student ID:**
-- **Section:**
+- **Name:MD.NAFIS KAMAL
+- **Student ID:0112620022
+- **Section:F
 - **Course:** CSE 1112
 - **Course Title:** Structured Programming Language Laboratory
-- **Trimester:**
+- **Trimester:Fall-263
 - **Instructor:**
 
 ## About This Repository
