@@ -31,7 +31,7 @@ void searchArray(int arr[], int n, int key)
             }
             else
             {
-                printf("' ");
+                printf(", ");
             }
             printf("%d", i);
             found = 1;
