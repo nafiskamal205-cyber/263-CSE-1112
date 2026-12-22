@@ -8,8 +8,8 @@ Blood Donating System.
 
 | No. | Name | Student ID | GitHub Username | Responsibility |
 |---|---|---|---|---|
-| 01 | MD.NAFIS KAMAL | 0112620022 |nafiskamal205-cyber | 263-CSE-1112 |
-| 02 | BARSHA RANI DEY | 0112620032 |barsha53735-droid | 263-CSE-1112|
+| 01 | MD.NAFIS KAMAL | 0112620022 |nafiskamal205-cyber |  |
+| 02 | BARSHA RANI DEY | 0112620032 |barsha53735-droid | |
 | 03 | FARIA TASNIM | 0112620167 | | |
 
 ### 2. Problem Statement
